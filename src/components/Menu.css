@@ -280,3 +280,9 @@ header p {
 .estado-pedido p {
     color: #d9cfc4;
 }
+
+.estado-pedido button[aria-pressed="true"] {
+    background: #feee86;
+    color: #1f1c2c;
+    font-weight: 700;
+}

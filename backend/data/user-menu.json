@@ -1,20 +1,20 @@
 [
   {
-    "id": "s4",
-    "title": "Mousse de Chocolate",
+    "id": "s3",
+    "title": "Bolo de Bolacha",
     "image": {
-      "src": "mouse.jpg",
-      "alt": "Taça de mousse de chocolate caseira."
+      "src": "bolo-de-bolacha.jpg",
+      "alt": "Fatia de bolo de bolacha com creme de manteiga."
     },
     "userID": "cliente",
     "estado": "em confeção"
   },
   {
-    "id": "pp3",
-    "title": "Polvo à Lagareiro",
+    "id": "pp2",
+    "title": "Bitoque",
     "image": {
-      "src": "polvo-a-lagareiro.jpg",
-      "alt": "Polvo assado com batatas a murro e azeite."
+      "src": "bitoque.jpg",
+      "alt": "Bife com ovo estrelado, batatas fritas e arroz."
     },
     "userID": "cliente",
     "estado": "em confeção"

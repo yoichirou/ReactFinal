@@ -19,12 +19,5 @@
     "password": "cozinheiro@gmail.com",
     "termsAndConditions": true,
     "role": "cozinheiro"
-  },
-  {
-    "name": "teste",
-    "email": "Teste@gmail.com",
-    "password": "Teste@gmail.com",
-    "termsAndConditions": true,
-    "role": "consumidor"
   }
 ]

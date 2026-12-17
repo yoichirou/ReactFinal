@@ -16,10 +16,10 @@
                                 {onUpdateEstado && (
                                 <div className="estado-pedido">
                                     <p>Estado: {item.estado ?? "pendente"}</p>
-                                    <button onClick={() => onUpdateEstado(item.id, "em confeção")}>
+                                    <button aria-pressed={item.estado === "em confeção"} onClick={() => onUpdateEstado(item.id, "em confeção")}>
                                         Em confeção
                                     </button>
-                                    <button onClick={() => onUpdateEstado(item.id, "entregue")}>
+                                    <button aria-pressed={item.estado === "entregue"} onClick={() => onUpdateEstado(item.id, "entregue")}>
                                         Entregue
                                     </button>
                                 </div>
