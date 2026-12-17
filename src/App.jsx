@@ -13,6 +13,7 @@ import Gestor from './pages/Gestor';
 import Cozinha from './pages/Cozinha';
 import ProtectedRoute from './components/layouts/ProtectedRoute';
 import NaoAutorizado from "./pages/NaoAutorizado";
+import AuthModal from './components/AuthModal';
 
 function App() {
   
@@ -23,8 +24,8 @@ function App() {
     element: <FrontOffice />,
     children: [
       { path: '/', element: <Homepage/>},
-      { path: '/registo', element: <Signup/>},
-      { path: '/login', element: <LoginPage/>},      
+      { path: '/registo', element: <><Homepage/><AuthModal><Signup/></AuthModal></>},
+      { path: '/login', element: <><Homepage/><AuthModal><LoginPage/></AuthModal></>},      
       { 
         element: <ProtectedRoute allowedRoles={["consumidor"]}/>,
         children: [{path: '/consumidor', element: <EscolherMenu/>}],
