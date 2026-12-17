@@ -1,0 +1,34 @@
+[
+  {
+    "id": "pp1",
+    "title": "Bacalhau à Brás",
+    "image": {
+      "src": "bacalhau-a-bras.jpg",
+      "alt": "Bacalhau desfiado com batata palha, ovo e azeitonas."
+    }
+  },
+  {
+    "id": "pp2",
+    "title": "Bitoque",
+    "image": {
+      "src": "bitoque.jpg",
+      "alt": "Bife com ovo estrelado, batatas fritas e arroz."
+    }
+  },
+  {
+    "id": "pp3",
+    "title": "Polvo à Lagareiro",
+    "image": {
+      "src": "polvo-a-lagareiro.jpg",
+      "alt": "Polvo assado com batatas a murro e azeite."
+    }
+  },
+  {
+    "id": "pp4",
+    "title": "Risotto de Cogumelos",
+    "image": {
+      "src": "risotto-de-cogumelos.jpeg",
+      "alt": "Risotto cremoso com cogumelos salteados."
+    }
+  }
+]

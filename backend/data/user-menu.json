@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s4",
+    "title": "Mousse de Chocolate",
+    "image": {
+      "src": "mouse.jpg",
+      "alt": "Taça de mousse de chocolate caseira."
+    },
+    "userID": "cliente",
+    "estado": "em confeção"
+  },
+  {
+    "id": "pp3",
+    "title": "Polvo à Lagareiro",
+    "image": {
+      "src": "polvo-a-lagareiro.jpg",
+      "alt": "Polvo assado com batatas a murro e azeite."
+    },
+    "userID": "cliente",
+    "estado": "em confeção"
+  },
+  {
+    "id": "e1",
+    "title": "Caldo Verde",
+    "image": {
+      "src": "caldo-verde-sem-batata.jpg",
+      "alt": "Tigela de caldo verde com rodelas de chouriço."
+    },
+    "userID": "cliente",
+    "estado": "em confeção"
+  }
+]

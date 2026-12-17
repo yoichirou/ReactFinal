@@ -1,0 +1,157 @@
+/* fundo */
+html body {
+    background:
+        linear-gradient(rgba(31, 28, 44, 0.3), rgba(31, 28, 44, 0.55)),
+        url("/fundo.jpg") center 60% / cover no-repeat fixed,
+        #1f1c2c;
+}
+
+/* botões da barra */
+.home-link,
+.home-botao {
+    padding: 0.5rem 1.4rem;
+    border: 2px solid #feee86;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.home-link {
+    color: #feee86;
+}
+
+.home-botao {
+    background: #feee86;
+    color: #1f1c2c;
+}
+
+.home-link:hover {
+    background: #feee86;
+    color: #1f1c2c;
+}
+
+.home-botao:hover {
+    background: transparent;
+    color: #feee86;
+}
+
+html body {
+    background:
+        linear-gradient(rgba(31, 28, 44, 0.3), rgba(31, 28, 44, 0.55)),
+        url("../../assets/fundo.jpg") center 60% / cover no-repeat fixed,
+        #1f1c2c;
+}
+
+/* Pagina Gestor */
+/* cartões */
+.painel {
+    background: rgba(28, 22, 18, 0.85) !important;
+    backdrop-filter: blur(6px);
+    border: 2px solid #feee86;
+    border-radius: 16px;
+}
+
+.painel h1, .painel h2, .painel h3, .painel h4, .painel h5, .painel h6 {
+    color: #feee86;
+}
+
+/* botões Submit */
+.painel button {
+    padding: 0.5rem 1.6rem;
+    border: 2px solid #feee86;
+    border-radius: 999px;
+    background: #feee86;
+    color: #1f1c2c;
+    font-family: inherit;
+    font-weight: 700;
+}
+
+.painel button:hover {
+    background: transparent;
+    color: #feee86;
+}
+
+/* nomes e listas de roles alinhados */
+
+/* formulários de registo: centrado */
+.painel form .form-label {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+/* só o cartão dos roles */
+.painel.roles li {
+    align-items: center;
+}
+
+.painel.roles li span {
+    width: 7rem;
+    flex-shrink: 0;
+    text-align: left;
+}
+
+/* Rodapé */
+.rodape {
+    margin-top: 3rem;
+    padding: 2rem 1rem 1rem;
+    background: rgba(28, 22, 18, 0.85);
+    border-top: 2px solid #feee86;
+    border-radius: 16px;
+    text-align: center;
+    color: #d9cfc4;
+}
+
+.rodape-colunas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1.5rem;
+}
+
+.rodape h5 {
+    color: #feee86;
+}
+
+.rodape-fim {
+    margin: 1.5rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 0.9rem;
+}
+
+#root > div {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 4rem);
+}
+
+.rodape {
+    margin-top: auto;
+}
+
+#root > div > .rodape {
+    margin-top: auto;
+}
+
+#root > div > :nth-last-child(2) {
+    margin-bottom: 3rem;
+}
+
+.aviso-sucesso {
+    width: fit-content;
+    margin: 0 auto 1rem;
+    padding: 0.5rem 1.2rem;
+    background: #1c1612;
+    border: 2px solid #feee86;
+    border-radius: 999px;
+    color: #feee86;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5);
+    animation: aviso-entra 0.3s ease-out;
+}
+
+@keyframes aviso-entra {
+    from { opacity: 0; transform: translateY(-1rem); }
+}

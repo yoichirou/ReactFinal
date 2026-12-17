@@ -1,0 +1,30 @@
+[
+  {
+    "name": "cliente",
+    "email": "diogoalexandremateus@gmail.com",
+    "password": "Coisa",
+    "termsAndConditions": true,
+    "role": "consumidor"
+  },
+  {
+    "name": "admin",
+    "email": "admin@gmail.com",
+    "password": "admin@gmail.com",
+    "termsAndConditions": true,
+    "role": "gestor"
+  },
+  {
+    "name": "Cozinheiro",
+    "email": "cozinheiro@gmail.com",
+    "password": "cozinheiro@gmail.com",
+    "termsAndConditions": true,
+    "role": "cozinheiro"
+  },
+  {
+    "name": "teste",
+    "email": "Teste@gmail.com",
+    "password": "Teste@gmail.com",
+    "termsAndConditions": true,
+    "role": "consumidor"
+  }
+]

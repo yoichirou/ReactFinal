@@ -1,0 +1,34 @@
+[
+  {
+    "id": "s1",
+    "title": "Arroz Doce",
+    "image": {
+      "src": "arroz-doce-cremoso.jpeg",
+      "alt": "Arroz doce polvilhado com canela."
+    }
+  },
+  {
+    "id": "s2",
+    "title": "Pastel de Nata",
+    "image": {
+      "src": "pastel-de-nata.jpg",
+      "alt": "Pastéis de nata acabados de sair do forno."
+    }
+  },
+  {
+    "id": "s3",
+    "title": "Bolo de Bolacha",
+    "image": {
+      "src": "bolo-de-bolacha.jpg",
+      "alt": "Fatia de bolo de bolacha com creme de manteiga."
+    }
+  },
+  {
+    "id": "s4",
+    "title": "Mousse de Chocolate",
+    "image": {
+      "src": "mouse.jpg",
+      "alt": "Taça de mousse de chocolate caseira."
+    }
+  }  
+]

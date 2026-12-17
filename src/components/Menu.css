@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@10..48,400;10..48,700&family=Raleway:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    line-height: 1.5;
+    color: #ffffff;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    min-height: 100%;
+}
+
+/* sem background aqui: o fundo vem do frontoffice.css */
+body {
+    margin: 0;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+}
+
+header img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: contain;
+    filter: drop-shadow(0 0 8px rgba(0, 0, 0, 0.4));
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 1rem;
+}
+
+header p {
+    margin: 0 auto;
+    font-size: 1.15rem;
+    max-width: 38ch;
+    color: #9eb5b4;
+}
+
+.menu-category {
+    max-width: 85rem;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: rgba(31, 28, 44, 0.85);
+    backdrop-filter: blur(6px);
+    border: 2px solid #feee86;
+    border-radius: 16px;
+}
+
+.menu-category h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.5rem;
+    margin: 0 0 1rem;
+    color: #feee86;
+    text-align: center;
+}
+
+.fallback-text {
+    text-align: center;
+}
+
+.menu {
+    max-width: 80rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin: 2rem auto;
+    padding: 0;
+    list-style: none;
+}
+
+@media (max-width: 900px) {
+    .menu { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+    .menu { grid-template-columns: 1fr; }
+}
+
+.menu-item {
+    position: relative;
+    border-radius: 8px;
+    background: #2b2740;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
+    animation: slide-up-fade-in 0.3s ease-out forwards;
+}
+
+.menu-item > button {
+    position: relative;
+    display: block;
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.menu-item:nth-child(odd) > button:hover,
+.menu-item:nth-child(odd) > button:focus-visible {
+    box-shadow: 0 0 8px 4px rgba(255, 217, 0, 0.6);
+    transform: rotate(5deg);
+}
+
+.menu-item:nth-child(even) > button:hover,
+.menu-item:nth-child(even) > button:focus-visible {
+    box-shadow: 0 0 8px 4px rgba(255, 217, 0, 0.6);
+    transform: rotate(-5deg);
+}
+
+.estado-pedido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    padding: 0.75rem;
+}
+
+.estado-pedido p {
+    grid-column: 1 / -1;
+    margin: 0;
+    text-align: center;
+    color: #c5d3d2;
+}
+
+.estado-pedido button {
+    padding: 0.45rem;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.estado-pedido button:hover,
+.estado-pedido button:focus-visible {
+    background: #feee86;
+    color: #1f1c2c;
+}
+
+.menu-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.menu-item h3 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: normal;
+    font-size: 0.9rem;
+    position: absolute;
+    bottom: 0;
+    right: 1rem;
+    margin: 1rem auto;
+    color: #000000;
+    background-color: #feee86;
+    border-radius: 4px;
+    padding: 0.15rem 0.35rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+}
+
+#delete-confirmation {
+    padding: 1rem;
+}
+
+#delete-confirmation h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.5rem;
+    margin: 0;
+    padding: 0;
+    color: #5d0909;
+}
+
+#delete-confirmation p {
+    margin: 0 auto;
+    font-size: 1.15rem;
+    max-width: 38ch;
+    color: #804242;
+}
+
+#confirmation-actions {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.button {
+    cursor: pointer;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #5d0909;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    color: #fff;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #3e0505;
+}
+
+.button-text {
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    color: #5d0909;
+}
+
+.modal::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.modal {
+    width: min(30rem, 90vw);
+    padding: 0;
+    border: none;
+    color: #1f1c2c;
+    background: #d5c7bc;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
+    animation: slide-down-fade-in 0.3s ease-out forwards;
+}
+
+.center {
+    text-align: center;
+}
+
+.error {
+    max-width: 40rem;
+    margin: 1rem auto;
+    padding: 1rem;
+    background-color: #f4c7c7;
+    color: #3e0505;
+}
+
+.modal .error {
+    margin: auto;
+}
+
+@keyframes slide-down-fade-in {
+    from { opacity: 0; transform: translateY(-3rem); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-up-fade-in {
+    from { opacity: 0; transform: translateY(3rem); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.menu-category {
+    background: rgba(28, 22, 18, 0.85);
+}
+
+.menu-item {
+    background: #2e251f;
+}
+
+.estado-pedido p {
+    color: #d9cfc4;
+}

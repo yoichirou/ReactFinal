@@ -1,0 +1,20 @@
+.homepage-card {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    border: 2px solid #feee86;
+    border-radius: 16px;
+    background: rgba(28, 22, 18, 0.8);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.35);
+}
+
+.homepage-card h1 {
+    color: #feee86;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+}
+
+.homepage-card p {
+    color: #c5d3d2;
+}

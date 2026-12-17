@@ -1,0 +1,86 @@
+/* ---------- Base ---------- */
+:root {
+  --bg: #15161a;
+  --campo: #22242a;
+  --borda: #34373f;
+  --texto: #e8e9ec;
+  --placeholder: #7d808a;
+  --destaque: #f2c94c;
+  --raio: 8px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--texto);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- Formulário ---------- */
+.login-form {
+  display: flex;
+  gap: 0.5rem;
+  width: min(680px, 92vw);
+  padding: 1.25rem;
+  background: #1b1d22;
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  margin: 2rem auto;
+  align-self: center;
+}
+
+.login-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--texto);
+  background: var(--campo);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.login-input::placeholder { color: var(--placeholder); }
+
+.login-input:focus {
+  outline: none;
+  border-color: var(--destaque);
+  box-shadow: 0 0 0 3px rgba(242, 201, 76, 0.2);
+}
+
+.login-button {
+  padding: 0.75rem 1.5rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  background: var(--destaque);
+  border: none;
+  border-radius: var(--raio);
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.1s;
+}
+
+.login-button:hover { filter: brightness(1.08); }
+.login-button:active { transform: translateY(1px); }
+.login-button:focus-visible {
+  outline: 2px solid var(--texto);
+  outline-offset: 2px;
+}
+
+/* ---------- Rodapé ---------- */
+.login-footer {
+  font-size: 0.875rem;
+  color: var(--placeholder);
+}
+
+/* ---------- Telemóvel ---------- */
+@media (max-width: 560px) {
+  .login-form { flex-direction: column; }
+  .login-button { width: 100%; }
+}

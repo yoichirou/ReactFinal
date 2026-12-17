@@ -1,0 +1,34 @@
+[
+  {
+    "id": "e1",
+    "title": "Caldo Verde",
+    "image": {
+      "src": "caldo-verde-sem-batata.jpg",
+      "alt": "Tigela de caldo verde com rodelas de chouriço."
+    }
+  },
+  {
+    "id": "e2",
+    "title": "Pastéis de Bacalhau",
+    "image": {
+      "src": "pasteis-de-bacalhau.jpg",
+      "alt": "Pastéis de bacalhau dourados num prato."
+    }
+  },
+  {
+    "id": "e3",
+    "title": "Salada de Polvo",
+    "image": {
+      "src": "salada-de-polvo.jpeg",
+      "alt": "Salada de polvo com cebola, pimento e coentros."
+    }
+  },
+  {
+    "id": "e4",
+    "title": "Queijo da Serra",
+    "image": {
+      "src": "images.jpg",
+      "alt": "Queijo da Serra amanteigado com tostas."
+    }
+  } 
+]
